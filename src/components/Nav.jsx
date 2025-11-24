@@ -1,11 +1,8 @@
 import React from 'react'
-import "./navbar.css"
 
-
-export default function Navbar() {
+export default function Nav() {
   return (
     <div>
-        
       
     </div>
   )
